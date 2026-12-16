@@ -5,13 +5,13 @@
 class Multiversectl < Formula
   desc "Run several complete copies of a multi-repository project side by side on one machine."
   homepage "https://multiversectl.dev/"
-  version "0.0.116"
+  version "0.0.117"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/multiversectl/multiversectl/releases/download/v0.0.116/multiversectl_0.0.116_darwin_amd64.tar.gz"
-      sha256 "aec429bf81a3210b6a7b125c12a926af93529b509cff67edb5b53c7ae3b3a6f5"
+      url "https://github.com/multiversectl/multiversectl/releases/download/v0.0.117/multiversectl_0.0.117_darwin_amd64.tar.gz"
+      sha256 "c823c4d1f2e5f91655fd5bc7fc6de6a62f665c40d0684f1b22742f43a2872680"
 
       define_method(:install) do
         bin.install "multiversectl"
@@ -20,8 +20,8 @@ class Multiversectl < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/multiversectl/multiversectl/releases/download/v0.0.116/multiversectl_0.0.116_darwin_arm64.tar.gz"
-      sha256 "76d089ecf02910c316801046299c06a3e5e159a3b42c29d4a0dec19a84f3bf1a"
+      url "https://github.com/multiversectl/multiversectl/releases/download/v0.0.117/multiversectl_0.0.117_darwin_arm64.tar.gz"
+      sha256 "fb49be2dd4a1c9d149ee6d3eb88047a23b909195414b82ffd8b620f3bc6ebfa0"
 
       define_method(:install) do
         bin.install "multiversectl"
@@ -33,8 +33,8 @@ class Multiversectl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/multiversectl/multiversectl/releases/download/v0.0.116/multiversectl_0.0.116_linux_amd64.tar.gz"
-      sha256 "4c17b28abeeef7b829aae50b3550c4037690bc60fe08bfcbcaa9c804c1708039"
+      url "https://github.com/multiversectl/multiversectl/releases/download/v0.0.117/multiversectl_0.0.117_linux_amd64.tar.gz"
+      sha256 "dd22fc7f786dde15fcaff62c36852d1e863ecea1918491dcec78e56cf1ed52b3"
       define_method(:install) do
         bin.install "multiversectl"
         bin.install "multiversectl-server"
@@ -42,8 +42,8 @@ class Multiversectl < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/multiversectl/multiversectl/releases/download/v0.0.116/multiversectl_0.0.116_linux_arm64.tar.gz"
-      sha256 "71c06ef629ba882eda7dd39860d66544e3a7e276e4a339fcd6d363cef974051c"
+      url "https://github.com/multiversectl/multiversectl/releases/download/v0.0.117/multiversectl_0.0.117_linux_arm64.tar.gz"
+      sha256 "8fff6f1e39ceff460ffffba33b7205712c2aabd2ab7600122e7db11403bc19fd"
       define_method(:install) do
         bin.install "multiversectl"
         bin.install "multiversectl-server"
